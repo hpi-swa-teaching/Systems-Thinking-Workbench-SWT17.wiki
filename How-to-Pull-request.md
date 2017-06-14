@@ -1,6 +1,6 @@
 # Für den Requester
 Ihr könnt eine PR dann mergen, wenn: 
-* Der Travis Build durchgeht
+* Der Travis Build **des HEADs** durchgeht 
 * mindestens zwei Reviewer die PR accepted haben 
 * kein Reviewer mehr changes requested.
 
