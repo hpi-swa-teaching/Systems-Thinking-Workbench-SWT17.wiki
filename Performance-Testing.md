@@ -3,6 +3,6 @@ Stärkere Performance Tests:
 ```smalltalk
 50 timesRepeat: [ self addNodeAt: (self width random)@(self height random)].
 self nodes do: 
-  [:a | self nodes do: 
-    a createConnectionFrom: b ofType: STWTransferConnection ] without: a. ].
+  [:a | self nodes do: [:b |
+    a createConnectionFrom: b ofType: STWTransferConnection ] without: a ].
 ```
