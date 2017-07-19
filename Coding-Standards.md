@@ -1,4 +1,3 @@
-# Coding Standards and Style Guidelines
 ### [Methods](#methods)
 
 - [Composed Method](#composed)
