@@ -50,6 +50,17 @@ For messages with two or more keywords put each key word/argument pair on its ow
 		ifFalse: [...].
 ```
 
+### <a name="blockparam" /> Block as parameter
+If a method has a single parameter and that parameter is a block and the object the method is invoked one is the result of a simple expression, leave the call is the same line as the simple expression.
+
+A simple expression is either:
+
+
+* The block is simple (one statement) or has a parameter declaration ([:p ... | ...])
+* The object the method is invoked one is the result of a simple expression
+
+
+
 ### <a name="rectang" /> Rectangular Block
 Make blocks rectangular with square brackets as upper left and bottom right corners.
 If statement is simple fit on one line:
