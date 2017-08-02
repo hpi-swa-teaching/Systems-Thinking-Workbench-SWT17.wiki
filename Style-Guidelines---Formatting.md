@@ -54,12 +54,18 @@ For messages with two or more keywords put each key word/argument pair on its ow
 If a method has a single parameter and that parameter is a block and the object the method is invoked one is the result of a simple expression, leave the call is the same line as the simple expression.
 
 A simple expression is either:
+1. self
+2. a directly accessed instance variable
+3. A method call without parameters on 1 or 2.
 
+Example:
 
-* The block is simple (one statement) or has a parameter declaration ([:p ... | ...])
-* The object the method is invoked one is the result of a simple expression
+```smalltalk
+self segment ifNotNil: [^ self].
 
-
+self potato segment
+    ifNotNil: [^ self].
+```
 
 ### <a name="rectang" /> Rectangular Block
 Make blocks rectangular with square brackets as upper left and bottom right corners.
@@ -67,6 +73,16 @@ If statement is simple fit on one line:
 ```smalltalk
 	ifTrue: [self recomputeAngle].
 ```
+If the block receives parameters, leave the parameter declaration in the line of the method.
+If this block consists of only one statement, leave the statement in the same line.
+
+```smalltalk
+    do: [:n | self recomputeAngle].
+    do: [:n |
+        self reset.
+        self recomputeAngle.].
+```
+
 If statement is compund, bring block onto its own line and indent like:
 ```samalltalk
 	ifTrue:
