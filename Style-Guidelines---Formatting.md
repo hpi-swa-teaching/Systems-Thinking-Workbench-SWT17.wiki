@@ -3,6 +3,7 @@
 - [Inline Message Pattern](#inline)
 - [Type Suggesting Parameter Name](#type)
 - [Indented Control Flow](#flow)
+- [Block as parameter](#blockparam)
 - [Rectangular Block](#rectang)
 - [Guard Clause](#guard)
 - [Conditional Expression](#cond)
