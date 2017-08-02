@@ -105,8 +105,7 @@ Use:
 ### <a name="enumParam" /> Simple Enumeration Parameter
 Call the parameter to an enumeration block "each". If there are nested enumeration blocks, append a descriptive word to all parameter names.
 ```smalltalk
-	self children 
-		do: [self processchild: each].
+	self children do: [self processchild: each].
 	
 	1 to: self width 
 		do: [:eachX | 
