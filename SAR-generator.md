@@ -35,7 +35,7 @@ result := suite run.
 archive addString: install as: 'install/preamble'.
 
 archive addString:
-'Use STWSimulation new openInWorld to open a simulation.
+'Use ''STWSimulation new openInWorld'' to open a simulation.
 
 Use the green buttons to start, stop and reset the simulation.
 
