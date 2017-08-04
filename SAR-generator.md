@@ -31,7 +31,7 @@ result := suite run.
 				''Would you like to read a short introduction?''
 			title: ''Success'')
 				ifTrue:
-					[self halt. (Workspace openLabel: ''How to use'') model contents: (self zip contentsOf: ''tutorial.txt'')]].'.
+					[(Workspace openLabel: ''How to use'') model contents: (self zip contentsOf: ''tutorial.txt'')]].'.
 archive addString: install as: 'install/preamble'.
 
 archive addString:
