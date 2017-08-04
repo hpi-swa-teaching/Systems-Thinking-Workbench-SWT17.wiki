@@ -1,3 +1,4 @@
+```smalltalk
 | packages install archive |
 
 packages := {'SystemsThinkingWorkbench-Core' . 'SystemsThinkingWorkbench-Test'}.
@@ -44,3 +45,4 @@ Create a connection by dragging from one node to another.
 Click on a Node or a Connection to get more options.' as: 'tutorial.txt'.
 
 archive writeToFileNamed: 'STW.sar'.
+```
