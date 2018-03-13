@@ -114,14 +114,14 @@ For coding conditional expressions where both branches assign or return a value,
 ---> format conditionals so their value is used where it clearly expressess the intent of the method.
 Instead of:
 ```smalltalk
-	cost
+	Class>>cost
 		self isInitialized
 			ifTrue: [^self calculateCost]
 			ifFalse: [^0].
 ```
 Use:
 ```smalltalk
-	cost
+	Class>cost
 		^ self isInitialized
 			ifTrue: [self calculateCost]
 			ifFalse: [0].
