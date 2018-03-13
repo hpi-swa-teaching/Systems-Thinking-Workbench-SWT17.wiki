@@ -19,7 +19,7 @@
 
 ### <a name="inline" /> Inline Message Pattern
 In **VERY LONG** methods write messages without explicit line breaks.  
-Do this
+Do this:
 ```smalltalk
 	from: fromInteger
 	to: toInteger
