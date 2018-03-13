@@ -1,4 +1,4 @@
-###  [Formatting](#format)
+###  [Potato Formatting](#format)
 
 - [Inline Message Pattern](#inline)
 - [Type Suggesting Parameter Name](#type)
