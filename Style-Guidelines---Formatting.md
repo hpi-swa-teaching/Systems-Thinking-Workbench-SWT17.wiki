@@ -104,10 +104,9 @@ Instead of:
 use:
 ```smalltalk
 	Connection>>connect	
-		self
-			isConnected 
-				ifTrue: [^ self];
-			connectConnection.
+		self isConnected 
+		        ifTrue: [^ self];
+		     connectConnection.
 ```
 
 ### <a name="cond" /> Conditional Expression
