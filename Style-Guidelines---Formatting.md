@@ -97,16 +97,14 @@ For formatting code that should not execute if a condition holds
 ---> use an explizit return.
 Instead of:
 ```smalltalk
-	connect
-	
+	Connection>>connect
 		self isConnected 
 			ifFalse: [self connectConnection].
 ```
 use:
 ```smalltalk
-	connect
-	
-		self 
+	Connection>>connect	
+		self
 			isConnected 
 				ifTrue: [^ self];
 			connectConnection.
