@@ -18,7 +18,7 @@
 ## <a name="format" /> Formatting
 
 ### <a name="inline" /> Inline Message Pattern
-In **VERY LONG** methods write messages without explicit line breaks.
+In **VERY LONG** methods write messages without explicit line breaks.  
 Do this
 ```smalltalk
 	from: fromInteger
