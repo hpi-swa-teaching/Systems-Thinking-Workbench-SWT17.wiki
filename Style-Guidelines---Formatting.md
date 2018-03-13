@@ -19,14 +19,14 @@
 
 ### <a name="inline" /> Inline Message Pattern
 In **VERY LONG** methods write messages without explicit line breaks.
-Instead of 
+Do this
 ```smalltalk
 	from: fromInteger
 	to: toInteger
 	with: aCollection
 	startingAt: startInteger
 ```
-this:
+instead of this:
 ```smalltalk
 	from: fromInteger to: toInteger with: aCollection startingAt: startInteger
 ```
